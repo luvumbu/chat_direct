@@ -1,0 +1,15 @@
+# Secrets / config locale
+config/database.php
+bot/bot_config.php
+
+# Logs & stockage
+storage/*.log
+storage/cache/
+
+# Outillage Claude
+.claude/
+
+# OS / éditeurs
+Thumbs.db
+.DS_Store
+*.swp
